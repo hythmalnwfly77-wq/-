@@ -1,0 +1,8 @@
+{
+  "name": "معلم المبرد الذكي - Al-Mubarrad Smart Teacher",
+  "description": "تطبيق تعليمي ذكي باسم 'المبرد' مصمم خصيصاً لطلاب سلطنة عُمان، يوفر شرحاً تفاعلياً للمنهج العماني باستخدام تقنيات الذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
